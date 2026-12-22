@@ -1,0 +1,8 @@
+{
+ "schemaVersion":1,"id":"legacy_smooth","version":"3.0.0","name":"Legacy Smooth",
+ "authors":["testmaster7"],"environment":"client",
+ "description":"Speeds up chunk data reads, biome lookups, visibility checks, particle lighting and text measurement. Includes a local frame and latency report. Made by testmaster7.",
+ "entrypoints":{"client":["legacy.smooth.Options"],"modmenu":["legacy.smooth.Menu"]},
+ "mixins":["legacy_smooth.mixins.json"],
+ "depends":{"fabricloader":">=0.18.4","minecraft":"1.21.11","java":">=21"}
+}

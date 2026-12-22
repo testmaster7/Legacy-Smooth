@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"headtest","version":"1.0.0","environment":"client","mixins":["virtual.json"],"entrypoints":{"preLaunch":["check.Head"]}}

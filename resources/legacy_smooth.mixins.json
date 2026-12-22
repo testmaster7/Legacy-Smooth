@@ -1,0 +1,1 @@
+{"required":true,"package":"legacy.smooth.mixin","compatibilityLevel":"JAVA_21","client":["Batch","Light","Frame","Width","Biomes","ChunkRead","Visibility","Latency","Invalidation","ParticleMotion","Rotation"],"injectors":{"defaultRequire":1}}

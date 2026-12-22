@@ -1,0 +1,163 @@
+
+Standalone
+[13:37:23] [Render thread/INFO]: [STDOUT]: COUNTS PASS
+BENCH false bulk 73.82 frustum 18.92
+BENCH true bulk 15.48 frustum 10.59
+BENCH true bulk 2.78 frustum 14.00
+BENCH false bulk 47.14 frustum 12.23
+BENCH false bulk 33.39 frustum 12.27
+BENCH true bulk 1.57 frustum 10.84
+BENCH true bulk 1.55 frustum 10.61
+BENCH false bulk 35.61 frustum 12.11
+BENCH false bulk 34.80 frustum 12.05
+BENCH true bulk 1.68 frustum 10.77
+BENCH true bulk 1.65 frustum 10.40
+BENCH false bulk 35.74 frustum 12.42
+BENCH false bulk 39.32 frustum 12.11
+BENCH true bulk 1.65 frustum 11.02
+[13:37:23] [Render thread/INFO]: [STDOUT]: WORK PASS
+[13:37:23] [Render thread/INFO]: [STDOUT]: PROBE PASS
+[13:37:32] [Render thread/INFO]: [STDOUT]: OFFSET PASS
+[13:37:32] [Render thread/INFO]: [STDOUT]: BIOME PASS
+BIOMETIME false 30.26
+BIOMETIME true 7.24
+BIOMETIME true 8.42
+BIOMETIME false 31.25
+BIOMETIME false 38.17
+BIOMETIME true 10.41
+BIOMETIME true 8.36
+BIOMETIME false 29.97
+BIOMETIME false 22.71
+BIOMETIME true 6.60
+[13:37:33] [Render thread/INFO]: [STDOUT]: AIR PASS 12115
+LOAD false chunk 11.244 air 48.834 bytes 26459328 total 535580
+LOAD true chunk 3.773 air 37.913 bytes 14810880 total 535580
+LOAD true chunk 5.722 air 30.119 bytes 14810880 total 535580
+LOAD false chunk 3.618 air 38.311 bytes 25001760 total 535580
+LOAD false chunk 4.368 air 35.909 bytes 25001760 total 535580
+LOAD true chunk 3.495 air 21.502 bytes 14810880 total 535580
+LOAD true chunk 3.580 air 46.407 bytes 14810880 total 535580
+LOAD false chunk 3.510 air 36.409 bytes 25001760 total 535580
+LOAD false chunk 5.122 air 34.847 bytes 25001760 total 535580
+LOAD true chunk 3.488 air 24.144 bytes 14810880 total 535580
+LOAD true chunk 3.706 air 21.318 bytes 14810880 total 535580
+LOAD false chunk 3.597 air 36.540 bytes 25001760 total 535580
+FRAMES false 38.888 46.441 155.573
+FRAMES true 37.999 52.523 61.375
+FRAMES true 38.788 53.873 78.788
+FRAMES false 35.437 43.758 47.659
+FRAMES false 36.406 47.210 67.875
+FRAMES true 36.507 47.218 56.521
+FRAMES true 35.595 45.209 61.503
+FRAMES false 36.872 53.666 70.215
+[13:38:01] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+Companion pack
+[13:36:35] [Render thread/INFO]: [STDOUT]: COUNTS PASS
+BENCH false bulk 63.79 frustum 16.42
+BENCH true bulk 17.72 frustum 15.37
+BENCH true bulk 1.96 frustum 10.38
+BENCH false bulk 35.27 frustum 11.74
+BENCH false bulk 33.57 frustum 11.52
+BENCH true bulk 1.45 frustum 10.96
+BENCH true bulk 1.83 frustum 12.39
+BENCH false bulk 33.65 frustum 12.31
+BENCH false bulk 33.73 frustum 11.54
+BENCH true bulk 1.46 frustum 10.31
+BENCH true bulk 1.45 frustum 10.25
+BENCH false bulk 33.74 frustum 11.67
+BENCH false bulk 33.39 frustum 11.69
+BENCH true bulk 1.47 frustum 10.18
+[13:36:35] [Render thread/INFO]: [STDOUT]: WORK PASS
+[13:36:35] [Render thread/INFO]: [STDOUT]: PROBE PASS
+[13:36:44] [Render thread/INFO]: [STDOUT]: OPTIONS PASS
+[13:36:44] [Render thread/INFO]: [STDOUT]: MENU PASS
+[13:36:45] [Render thread/INFO]: [STDOUT]: OFFSET PASS
+[13:36:45] [Render thread/INFO]: [STDOUT]: BIOME PASS
+BIOMETIME false 23.81
+BIOMETIME true 5.81
+BIOMETIME true 5.80
+BIOMETIME false 21.98
+BIOMETIME false 23.82
+BIOMETIME true 5.71
+BIOMETIME true 5.82
+BIOMETIME false 22.80
+BIOMETIME false 21.66
+BIOMETIME true 6.25
+[13:36:45] [Render thread/INFO]: [STDOUT]: AIR PASS 12115
+LOAD false chunk 10.567 air 17.363 bytes 29866720 total 535580
+LOAD true chunk 4.411 air 24.380 bytes 14014240 total 535580
+LOAD true chunk 36.941 air 33.398 bytes 14014240 total 535580
+LOAD false chunk 3.306 air 20.923 bytes 29866720 total 535580
+LOAD false chunk 3.379 air 12.047 bytes 29866720 total 535580
+LOAD true chunk 3.347 air 7.915 bytes 14014240 total 535580
+LOAD true chunk 3.314 air 7.901 bytes 14014240 total 535580
+LOAD false chunk 3.356 air 32.548 bytes 29866552 total 535580
+LOAD false chunk 3.341 air 42.697 bytes 29866720 total 535580
+LOAD true chunk 3.435 air 20.943 bytes 14014240 total 535580
+LOAD true chunk 3.374 air 67.950 bytes 14014240 total 535580
+LOAD false chunk 5.479 air 53.105 bytes 29319360 total 535580
+FRAMES false 42.199 57.938 72.692
+FRAMES true 40.444 50.348 68.038
+FRAMES true 35.464 49.275 62.767
+FRAMES false 35.064 47.650 107.442
+FRAMES false 32.010 40.699 68.981
+FRAMES true 31.937 39.146 78.764
+FRAMES true 33.599 43.740 67.593
+FRAMES false 32.208 42.997 66.179
+[13:37:12] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+Expanded
+[13:35:48] [Render thread/INFO]: [STDOUT]: COUNTS PASS
+BENCH false bulk 118.87 frustum 18.77
+BENCH true bulk 19.95 frustum 17.10
+BENCH true bulk 3.63 frustum 10.25
+BENCH false bulk 33.22 frustum 11.85
+BENCH false bulk 33.69 frustum 11.63
+BENCH true bulk 3.25 frustum 10.31
+BENCH true bulk 3.34 frustum 12.01
+BENCH false bulk 36.56 frustum 13.59
+BENCH false bulk 40.97 frustum 13.28
+BENCH true bulk 3.58 frustum 11.73
+BENCH true bulk 3.56 frustum 11.49
+BENCH false bulk 38.09 frustum 13.67
+BENCH false bulk 34.26 frustum 12.00
+BENCH true bulk 3.49 frustum 10.41
+[13:35:49] [Render thread/INFO]: [STDOUT]: WORK PASS
+[13:35:49] [Render thread/INFO]: [STDOUT]: PROBE PASS
+[13:35:58] [Render thread/INFO]: [STDOUT]: MENU PASS
+[13:35:59] [Render thread/INFO]: [STDOUT]: OFFSET PASS
+[13:35:59] [Render thread/INFO]: [STDOUT]: BIOME PASS
+BIOMETIME false 29.68
+BIOMETIME true 5.14
+BIOMETIME true 5.25
+BIOMETIME false 21.35
+BIOMETIME false 21.87
+BIOMETIME true 5.19
+BIOMETIME true 5.04
+BIOMETIME false 23.46
+BIOMETIME false 21.97
+BIOMETIME true 8.42
+[13:35:59] [Render thread/INFO]: [STDOUT]: AIR PASS 12115
+LOAD false chunk 9.991 air 22.936 bytes 29866720 total 535580
+LOAD true chunk 4.387 air 15.889 bytes 14014240 total 535580
+LOAD true chunk 6.062 air 13.732 bytes 14014240 total 535580
+LOAD false chunk 4.145 air 30.163 bytes 29865928 total 535580
+LOAD false chunk 5.074 air 28.820 bytes 28296072 total 535580
+LOAD true chunk 4.012 air 5.633 bytes 12242640 total 535580
+LOAD true chunk 3.844 air 5.801 bytes 12242640 total 535580
+LOAD false chunk 6.362 air 9.510 bytes 26396640 total 535580
+LOAD false chunk 3.851 air 10.601 bytes 26396640 total 535580
+LOAD true chunk 3.995 air 5.708 bytes 12242640 total 535580
+LOAD true chunk 4.197 air 6.514 bytes 12242640 total 535580
+LOAD false chunk 3.898 air 9.805 bytes 26396640 total 535580
+FRAMES false 28.580 35.424 39.588
+FRAMES true 28.532 32.185 34.162
+FRAMES true 28.758 34.769 47.029
+FRAMES false 30.994 39.545 79.839
+FRAMES false 28.097 34.038 34.810
+FRAMES true 28.307 36.542 57.878
+FRAMES true 29.119 37.165 80.156
+FRAMES false 28.237 33.515 75.882
+[13:36:21] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[13:36:21] [Server thread/INFO]: [FastQuit] Finished saving "Demo World" (0s)
